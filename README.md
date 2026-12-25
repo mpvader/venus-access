@@ -8,3 +8,7 @@ venus-platform, it is only responsible for services which are required for
 enhance / develop venus-platform, without a risk of locking yourself out.
 
 
+## Tests
+
+`test/run-in-container.sh` builds venus-access and tests it against
+localsettings master in an Ubuntu container; needs podman or docker.
